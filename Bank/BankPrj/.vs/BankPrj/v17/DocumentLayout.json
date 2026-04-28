@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\ucusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmbankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmbankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\frmaddedituser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmaddedituser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\frmaddedituser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmaddedituser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\ucmakepaybills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:ucmakepaybills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\frmsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|e:\\marwan\\my projects\\c#\\course 18\\bank\\bankprj\\frmsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmbankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}|BankPrj.csproj|solutionrelative:frmbankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmLogin.cs [Design]",
+              "RelativeToolTip": "frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T22:57:30.651Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ucMakePaybills.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucMakePaybills.cs",
+              "RelativeDocumentMoniker": "ucMakePaybills.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucMakePaybills.cs [Design]",
+              "RelativeToolTip": "ucMakePaybills.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T22:25:29.869Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ucUser.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUser.cs",
+              "RelativeDocumentMoniker": "ucUser.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUser.cs",
+              "RelativeToolTip": "ucUser.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T22:09:52.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmAddEditUser.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmAddEditUser.cs",
+              "RelativeDocumentMoniker": "frmAddEditUser.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmAddEditUser.cs [Design]",
+              "RelativeToolTip": "frmAddEditUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:44:28.207Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAddEditUser.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmAddEditUser.cs",
+              "RelativeDocumentMoniker": "frmAddEditUser.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmAddEditUser.cs",
+              "RelativeToolTip": "frmAddEditUser.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAALgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:43:53.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ucAccounts.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucAccounts.cs",
+              "RelativeDocumentMoniker": "ucAccounts.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucAccounts.cs",
+              "RelativeToolTip": "ucAccounts.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAADwv4wAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:02:51.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ucAccounts.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucAccounts.cs",
+              "RelativeDocumentMoniker": "ucAccounts.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucAccounts.cs [Design]",
+              "RelativeToolTip": "ucAccounts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T21:15:18.425Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ucUsers.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUsers.cs",
+              "RelativeDocumentMoniker": "ucUsers.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUsers.cs",
+              "RelativeToolTip": "ucUsers.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAUwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T20:39:08.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ucUsers.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUsers.cs",
+              "RelativeDocumentMoniker": "ucUsers.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\ucUsers.cs [Design]",
+              "RelativeToolTip": "ucUsers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:39:21.408Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmBankMenu.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmBankMenu.cs",
+              "RelativeDocumentMoniker": "frmBankMenu.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmBankMenu.cs [Design]",
+              "RelativeToolTip": "frmBankMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:12:21.854Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmSignUP.cs [Design]",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmSignUP.cs",
+              "RelativeDocumentMoniker": "frmSignUP.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmSignUP.cs [Design]",
+              "RelativeToolTip": "frmSignUP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T22:53:57.002Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmSignUP.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmSignUP.cs",
+              "RelativeDocumentMoniker": "frmSignUP.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmSignUP.cs",
+              "RelativeToolTip": "frmSignUP.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv2QAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T22:53:58.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmBankMenu.cs",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmBankMenu.cs",
+              "RelativeDocumentMoniker": "frmBankMenu.cs",
+              "ToolTip": "E:\\Marwan\\My projects\\C#\\Course 18\\Bank\\BankPrj\\frmBankMenu.cs",
+              "RelativeToolTip": "frmBankMenu.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAAADQBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:33:10.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

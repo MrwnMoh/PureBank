@@ -1,0 +1,8 @@
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\bin\Debug\BankDataAccess.dll
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\bin\Debug\BankDataAccess.pdb
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\bin\Debug\Guna.UI2.dll
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\obj\Debug\BankDataAccess.csproj.AssemblyReference.cache
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\obj\Debug\BankDataAccess.csproj.CoreCompileInputs.cache
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\obj\Debug\BankData.6526828F.Up2Date
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\obj\Debug\BankDataAccess.dll
+E:\Marwan\My projects\C#\Course 18\Bank\BankDataAccess\obj\Debug\BankDataAccess.pdb

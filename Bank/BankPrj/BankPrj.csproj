@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DDDD1F81-F5EE-4B2F-A9B9-5EC5A5761886}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BankPrj</RootNamespace>
+    <AssemblyName>BankPrj</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsNavigations.cs" />
+    <Compile Include="frmAddEditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddEditUser.Designer.cs">
+      <DependentUpon>frmAddEditUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBankMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBankMenu.Designer.cs">
+      <DependentUpon>frmBankMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSignUP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSignUP.Designer.cs">
+      <DependentUpon>frmSignUP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTransaction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTransaction.Designer.cs">
+      <DependentUpon>frmTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ucAccount.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucAccount.Designer.cs">
+      <DependentUpon>ucAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucAccounts.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucAccounts.Designer.cs">
+      <DependentUpon>ucAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucAccountTrnsactions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucAccountTrnsactions.Designer.cs">
+      <DependentUpon>ucAccountTrnsactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDashboard.Designer.cs">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMakeDeposit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMakeDeposit.Designer.cs">
+      <DependentUpon>ucMakeDeposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMakePaybills.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMakePaybills.Designer.cs">
+      <DependentUpon>ucMakePaybills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMakeTransactions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMakeTransactions.Designer.cs">
+      <DependentUpon>ucMakeTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMakeWithdraw.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMakeWithdraw.Designer.cs">
+      <DependentUpon>ucMakeWithdraw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucQuickActions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQuickActions.Designer.cs">
+      <DependentUpon>ucQuickActions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucSmallAccountBalance.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucSmallAccountBalance.Designer.cs">
+      <DependentUpon>ucSmallAccountBalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTansactionsNav.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTansactionsNav.Designer.cs">
+      <DependentUpon>ucTansactionsNav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLongAccountTransactions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLongAccountTransactions.Designer.cs">
+      <DependentUpon>ucLongAccountTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLongTransaction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLongTransaction.Designer.cs">
+      <DependentUpon>ucLongTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucNoAccounts.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucNoAccounts.Designer.cs">
+      <DependentUpon>ucNoAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalActions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalActions.Designer.cs">
+      <DependentUpon>ucTotalActions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalAdmins.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalAdmins.Designer.cs">
+      <DependentUpon>ucTotalAdmins.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalBalance.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalBalance.Designer.cs">
+      <DependentUpon>ucTotalBalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalBalances.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalBalances.Designer.cs">
+      <DependentUpon>ucTotalBalances.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalDeposit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalDeposit.Designer.cs">
+      <DependentUpon>ucTotalDeposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalTransactions.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalTransactions.Designer.cs">
+      <DependentUpon>ucTotalTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalUsers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalUsers.Designer.cs">
+      <DependentUpon>ucTotalUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTotalWithdrawl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTotalWithdrawl.Designer.cs">
+      <DependentUpon>ucTotalWithdrawl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTransaction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTransaction.Designer.cs">
+      <DependentUpon>ucTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucUser.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucUser.Designer.cs">
+      <DependentUpon>ucUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucUsers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucUsers.Designer.cs">
+      <DependentUpon>ucUsers.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmAddEditUser.resx">
+      <DependentUpon>frmAddEditUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBankMenu.resx">
+      <DependentUpon>frmBankMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSignUP.resx">
+      <DependentUpon>frmSignUP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTransaction.resx">
+      <DependentUpon>frmTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ucAccount.resx">
+      <DependentUpon>ucAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucAccounts.resx">
+      <DependentUpon>ucAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucAccountTrnsactions.resx">
+      <DependentUpon>ucAccountTrnsactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDashboard.resx">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMakeDeposit.resx">
+      <DependentUpon>ucMakeDeposit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMakePaybills.resx">
+      <DependentUpon>ucMakePaybills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMakeTransactions.resx">
+      <DependentUpon>ucMakeTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMakeWithdraw.resx">
+      <DependentUpon>ucMakeWithdraw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQuickActions.resx">
+      <DependentUpon>ucQuickActions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucSmallAccountBalance.resx">
+      <DependentUpon>ucSmallAccountBalance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTansactionsNav.resx">
+      <DependentUpon>ucTansactionsNav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLongAccountTransactions.resx">
+      <DependentUpon>ucLongAccountTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLongTransaction.resx">
+      <DependentUpon>ucLongTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucNoAccounts.resx">
+      <DependentUpon>ucNoAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalActions.resx">
+      <DependentUpon>ucTotalActions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalAdmins.resx">
+      <DependentUpon>ucTotalAdmins.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalBalance.resx">
+      <DependentUpon>ucTotalBalance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalBalances.resx">
+      <DependentUpon>ucTotalBalances.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalDeposit.resx">
+      <DependentUpon>ucTotalDeposit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalTransactions.resx">
+      <DependentUpon>ucTotalTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalUsers.resx">
+      <DependentUpon>ucTotalUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTotalWithdrawl.resx">
+      <DependentUpon>ucTotalWithdrawl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTransaction.resx">
+      <DependentUpon>ucTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucUser.resx">
+      <DependentUpon>ucUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucUsers.resx">
+      <DependentUpon>ucUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BankBessnies\BankBessnies.csproj">
+      <Project>{5db7ca96-9b16-4d57-b49d-05ec6b679e50}</Project>
+      <Name>BankBessnies</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BacnkLoginBackground.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arroba.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AtSign.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Google__G__logo.svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\purepng.com-apple-logologobrand-logoiconslogos-251519938788qhgdl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\45103.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image Apr 21, 2026, 12_00_39 PM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\makeit-more-better.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SignUp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SIGNUP_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\make-it-more-better.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addUser.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DepositIcone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Withdrawl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Transactions.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Paybils.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image Apr 24, 2026, 03_52_11 PM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check - Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check - Copy %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LastJoineDAte.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\joinedDate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Balacne.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AccountNumber.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phone1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\write.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\balance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TotalUers1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\team.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AddEdituser.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PureBank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Transactions - Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TotalTranactions.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
